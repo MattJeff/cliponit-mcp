@@ -1,5 +1,7 @@
 # ClipOnIt MCP Server — AI Explainer videos
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mattjeff-cliponit-mcp-48ef1d2f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mattjeff-cliponit-mcp-48ef1d2f)
+
 [![i18n](https://img.shields.io/endpoint?url=https%3A%2F%2Fapi.glotlang.com%2Fbadge%2Fcliponit.json)](https://glotlang.com)
 
 > Ask Claude, ChatGPT or any MCP client for an explainer video on any topic and get back a finished vertical MP4: script, voice-over, animation, subtitles and music. 24 visual styles, and yours.
